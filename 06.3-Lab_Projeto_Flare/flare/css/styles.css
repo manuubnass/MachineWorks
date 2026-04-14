@@ -109,9 +109,9 @@
      * color-2(#eb5e55)
      * color-3(#f2d0a4)
      */
-    --color-1: hsla(345, 93%, 44%, 1);
-    --color-2: hsla(4, 79%, 63%, 1);
-    --color-3: hsla(34, 75%, 80%, 1);
+    --color-1: hsla(265, 74.7%, 52.7%, 1);
+    --color-2: hsla(309, 64.4%, 61.7%, 1);
+    --color-3: hsla(279, 73.7%, 53.7%, 1);
 
     /* theme color variations
      */
