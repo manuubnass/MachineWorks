@@ -110,8 +110,8 @@
      * color-3(#f2d0a4)
      */
     --color-1: #483D8B;
-    --color-2: hsla(309, 64.4%, 61.7%, 1);
-    --color-3: hsla(279, 73.7%, 53.7%, 1);
+    --color-2: 	#8B008B;
+    --color-3: 	#FF69B4;
 
     /* theme color variations
      */
